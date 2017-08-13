@@ -1,6 +1,6 @@
-Welcome to the public documentation of PegelAlarm REST services!
+Welcome to the public documentation of PegelAlarm Web!
 
-The PegelAlarm REST API provides programmatic access to read, write, ... PegelAlarm data. For questions contact us office@sobos.at.
+This documentation teaches you how to configure the look and feel of the PegelAlarm website. For questions contact us office@sobos.at.
 
 # Displayed area
 1. Zoom to station  
