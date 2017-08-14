@@ -17,6 +17,6 @@ Centers and zooms the map so that the region's corners fit the displayed screen.
 
 # Welcome dialog
 
-Defines if the Welcome dialog is shown.
+Defines whether the Welcome dialog is shown or not.
 **Parameters:** welcome
-**Example:** https://pegelalarm.at/paw/?welcome=false
+**Example:** https://pegelalarm.at/paw/?welcome=true
