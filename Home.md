@@ -2,7 +2,7 @@ Welcome to the public documentation of PegelAlarm website API!
 
 The PegelAlarm Widget-API provides parameters to control the appearance of https://pegelalarm.com or parts of it. For questions contact us office@sobos.at.
 
-# Embed PegelAlarm widgets on your site
+# Embed PegelAlarm widgets into your website
   * [[List widget]]
   * [[Chart widget]]
   * [[Image widget]]
