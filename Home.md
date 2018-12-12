@@ -11,6 +11,6 @@ The PegelAlarm Widget-API provides parameters to control the appearance of https
   * [[Parameters for the website]]
 
 # Calling the PegelAlarm REST-API
-  * [restapi](https://github.com/SOBOS-GmbH/pegelalarm_public_pas_doc/wiki)
+  * [REST-API/Interface](https://github.com/SOBOS-GmbH/pegelalarm_public_pas_doc/wiki)
 
 
