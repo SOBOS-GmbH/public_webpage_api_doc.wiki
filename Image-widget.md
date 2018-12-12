@@ -1,4 +1,4 @@
-We provide overview images per country that display the current flooding status. Easily integrate them into any website or application. Simply copy the URLs or the following images' addresses 
+We provide overview images per country that display the current flooding status. You can easily integrate them for free into any website or application. Simply copy the URLs below or use the following images' addresses 
 * http://sobos.at/viz-pa-map/Pegelalarm_Deutschland_current.png
 * http://sobos.at/viz-pa-map/Pegelalarm_Österreich_current.png
 * http://sobos.at/viz-pa-map/Pegelalarm_Schweiz_current.png
