@@ -3,7 +3,7 @@ Welcome to the public documentation of PegelAlarm website API!
 The PegelAlarm Widget-API provides parameters to control the appearance of https://pegelalarm.com or parts of it. For questions contact us office@sobos.at.
 
 # Embed PegelAlarm widgets into your website
-  * A station's waterlevel [[Chart widget]]
+  * A gauge's waterlevel [[Chart widget]]
   * An area's gauge [[List widget]]
   * Country flood severity [[Image widget]]
 
