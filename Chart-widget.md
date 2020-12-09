@@ -1,8 +1,14 @@
-See http://www.sobos.at/doc/chart.html
-
-You can freely integrate every station's waterlevel into a website. Simply copy the <ifrme>-code into your HTML page and you are good to go.
+You can freely integrate every of our station's waterlevels into your own website. Follow these 3 steps
+1. Open our website at http://earlyfloodalert.com
+1. Click on the gauge station that you want to integrate
+1. Click on "Share" and "Embed HTML diagram"
+1. Copy the iframe-code into your HTML page and you are good to go.
 
 # Waterlevel in an iFrame
+![Waterlevel of a gauge in a chart](https://github.com/SOBOS-GmbH/pegelalarm_public_paw_doc/blob/master/images/chart_waterlevel.png)
+
+## Customize HTML code
+You can customize the iframe's content using some HTML and CSS
 ```HTML
 <iframe
 	src="https://pegelalarm.at/paw/chart.html?commonid=205641-at&lang=de&autoReloadMins=3"
@@ -12,6 +18,8 @@ You can freely integrate every station's waterlevel into a website. Simply copy 
 </iframe>
 ```
 
+
+
 # Attributes
 ## Response attribute description
 | Name          | Optional        | Example         | Description
@@ -20,12 +28,13 @@ You can freely integrate every station's waterlevel into a website. Simply copy 
 | src.commonid  | no              | 205641-at       | The unique id of this measurement station.
 | src.lang      | yes             | en              | The language in which the chart should be displayed. Possible values: de, en and it
 | src.autoReloadMins | yes        | 5               | Defines if and how often - in minutes - the chart should be reloaded. 0 means no auo-reload.
+| src.timeWindow| yes             | 7day            | Defines number of days to be displayed
+| src.type      | yes             | height          | Defines if you want to initially show waterlevels in '_height_' (cm) or '_flow_' (m³/s)
+| src.customerCss | yes           | https://...     | Defines a URL to your custom CSS file.
 | width         | no              | 100%            | The width of the iFrame in % of the full page or as pixel value. A minimum for this value is 360px.
 | height        | yes             | 303px           | The height of the iFrame in pixels. Suggested value is 303 px.
 | style         | yes             | border:0px      | The height of the iFrame in pixels. Suggested value is 303 px.
 | name          | yes             | Flood info      | A title on top of the iFrame.
-
-
 
 
 # Optional CSS
