@@ -8,7 +8,7 @@ You can freely integrate every station's waterlevel into your own website. Follo
 ![Waterlevel of a gauge in a chart](https://github.com/SOBOS-GmbH/pegelalarm_public_paw_doc/blob/master/images/chart_waterlevel.png)
 
 # Customize the Chart
-You can customize the iframe's content using some HTML and CSS
+You can customize the iframe's content using HTML and CSS.
 ```HTML
 <iframe
 	src="https://pegelalarm.at/paw/chart.html?commonid=205641-at&lang=de&autoReloadMins=3"
