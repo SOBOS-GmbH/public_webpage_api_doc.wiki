@@ -40,9 +40,9 @@ You can customize the iframe's content using HTML and CSS.
 
 ## Optional CSS
 If you want to adapt the look of the iFrame to match your containing website, you can customize the iFrame using CSS. See above's parameter **_customerCss_**. We have prepared a few example CSS files to fasten your implementation. 
-- Download one the example CSS files from our server: [grey-chart.css](https://github.com/SOBOS-GmbH/pegelalarm_public_paw_doc/blob/master/css-examples/grey-chart.css)
-- Adapt the CSS file to your UI needs
-- Upload the CSS file to your server
-- Refer to the CSS-file in the URL-parameter 'customerCss' of the 'src'-URL
+1. Download the example CSS file from our server: [grey-chart.css](https://github.com/SOBOS-GmbH/pegelalarm_public_paw_doc/blob/master/css-examples/grey-chart.css)
+1. Adapt the CSS file to your UI needs
+1. Upload the CSS file to your server
+1. Refer to the CSS-file in the URL-parameter 'customerCss' of the 'src'-URL
 
 ![](https://github.com/SOBOS-GmbH/pegelalarm_public_paw_doc/blob/master/images/chart_waterlevel_grey.png)
