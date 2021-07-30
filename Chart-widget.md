@@ -1,6 +1,6 @@
 You can freely integrate every station's waterlevel into your own website. Follow these 4 simple steps
-1. Open our website at http://earlyfloodalert.com
-1. Click on the gauge station that you want to integrate
+1. Open our website at http://earlyfloodalert.com/paw
+1. Click on the gauge that you want to integrate
 1. Click on "Share" and "Embed HTML diagram"
 1. Copy the iframe-code into your HTML page and you are good to go.
 
