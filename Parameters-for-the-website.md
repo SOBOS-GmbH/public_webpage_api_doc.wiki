@@ -26,4 +26,4 @@ Moves the map camera to the given point and zooms to the given level.
 
 Defines whether the Welcome dialog is shown or not.  
 **Parameters:** welcome  
-**Example:** https://pegelalarm.at/paw/?welcome=true
+**Example:** https://pegelalarm.at/paw/?welcome=false
