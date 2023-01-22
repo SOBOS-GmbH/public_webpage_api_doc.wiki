@@ -1,11 +1,8 @@
-You can freely integrate every station's waterlevel into your own website. Follow these 4 simple steps
+You can freely integrate every station's waterlevel into your website. Follow these 4 simple steps
 1. Open our website at http://earlyfloodalert.com/paw
 1. Click on the gauge that you want to integrate
 1. Click on "Share" and "Embed HTML diagram"
 1. Copy the iframe-code into your HTML page and you are good to go.
-
-# Example result
-![Waterlevel of a gauge in a chart](https://github.com/SOBOS-GmbH/pegelalarm_public_paw_doc/blob/master/images/chart_waterlevel.png)
 
 # Customize the Chart
 You can customize the iframe's content using HTML and CSS.
@@ -17,6 +14,10 @@ You can customize the iframe's content using HTML and CSS.
 	name="waterchart">
 </iframe>
 ```
+
+# Example result
+![Waterlevel of a gauge in a chart](https://github.com/SOBOS-GmbH/pegelalarm_public_paw_doc/blob/master/images/chart_waterlevel.png)
+
 
 ## Attributes
 ### Response attribute description
