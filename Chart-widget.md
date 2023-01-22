@@ -4,7 +4,7 @@ You can freely integrate every station's waterlevel into your website. Follow th
 1. Click on "Share" and "Embed HTML diagram"
 1. Copy the iframe-code into your HTML page and you are good to go.
 
-# Customize the Chart
+# Integration
 You can customize the iframe's content using HTML and CSS.
 ```HTML
 <iframe
