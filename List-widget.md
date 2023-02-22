@@ -1,5 +1,8 @@
 You can freely integrate a widget containing a list of gauges from a certain region (geographical bounding box) and their current waterlevel into your website. 
 
+# Example output
+![List of gauges from an area](https://github.com/SOBOS-GmbH/pegelalarm_public_paw_doc/blob/master/images/list_widget.png)
+
 # Integration
 You can customize the iframe's content using HTML and CSS.
 ```HTML
@@ -10,9 +13,7 @@ You can customize the iframe's content using HTML and CSS.
 </iframe>
 ```
 
-# Example result
-![List of gauges from an area](https://github.com/SOBOS-GmbH/pegelalarm_public_paw_doc/blob/master/images/list_widget.png)
-
+Hint: The list is sorted by the distance of each station (gauge) to the center of your given bounding box. Thus, stations closer to the middle of the bounding box are listed first.
 
 ## Attributes
 ### Response attribute description
