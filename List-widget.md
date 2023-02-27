@@ -28,7 +28,7 @@ Hint: The list is sorted by the distance of each station (gauge) to the center o
 | src.lang      | yes             | en, de, it      | The language in which the chart should be displayed.
 | src.scrolling | yes             | yes, no | 
 
-## Optional CSS
+## Customize widget colors to your company brand
 If you want to adapt the look of the iFrame to match your containing website, you can customize the iFrame using CSS. See above's parameter **_customerCss_**. We have prepared a few example CSS files to fasten your implementation. 
 1. Download the example CSS file from our server: [grey-chart.css](https://github.com/SOBOS-GmbH/pegelalarm_public_paw_doc/blob/master/css-examples/grey-chart.css)
 1. Adapt the CSS file to your UI needs
