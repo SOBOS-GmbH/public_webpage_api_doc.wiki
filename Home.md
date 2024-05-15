@@ -5,7 +5,6 @@ The PegelAlarm Widget-API provides parameters to control the appearance of https
 # Embed PegelAlarm widgets into your website
   * A gauge's waterlevel [[Chart widget]]
   * An area's gauge [[List widget]]
-  * Country flood severity [[Image widget]]
 
 # Call and control the PegelAlarm website
   * [[Parameters for the website]]
